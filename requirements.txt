@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+yfinance
+google-genai
+Flask
+waitress
+psycopg2-binary
+requests
